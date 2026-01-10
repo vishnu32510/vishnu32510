@@ -57,22 +57,6 @@ Showcased in **[Perplexity API Cookbook](https://docs.perplexity.ai/cookbook/sho
 - 🛠 Maintainer of open-source Flutter SDKs  
 
 ---
-## 📊 GitHub Stats
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=vishnu32510&show_icons=true&theme=tokyonight" alt="Vishnu's GitHub stats"/>
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu32510&layout=compact&theme=tokyonight" alt="Top Langs"/>
-    </td>
-  </tr>
-</table>
-
----
-
----
 
 ## 🛠 Tech Stack
 
@@ -87,15 +71,33 @@ Showcased in **[Perplexity API Cookbook](https://docs.perplexity.ai/cookbook/sho
 **Backend & Cloud:**  
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-black?logo=flask&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?logo=google-cloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![Twirl API](https://img.shields.io/badge/Twirl_API-3B82F6)
 
 **AI & Data:**  
 ![LangChain](https://img.shields.io/badge/LangChain-2C2C2C?logo=chainlink&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+
+**Cloud, DevOps & Infrastructure:**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?logo=google-cloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoft-azure&logoColor=white)
+![Cloud Run](https://img.shields.io/badge/Cloud_Run-4285F4?logo=google-cloud&logoColor=white)
+![Pub/Sub](https://img.shields.io/badge/Pub/Sub-4285F4?logo=google-cloud&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/Lambda-FF9900?logo=aws-lambda&logoColor=white)
+![ECS](https://img.shields.io/badge/AWS_ECS-FF9900?logo=amazon-ecs&logoColor=white)
+![EC2](https://img.shields.io/badge/AWS_EC2-FF9900?logo=amazon-ec2&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+**Databases & Storage:**  
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![Firestore](https://img.shields.io/badge/Firestore-FFCA28?logo=firebase&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+
 
 💡 *Always open to collaborations, open-source contributions, and innovative projects.*
